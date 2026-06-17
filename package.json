@@ -1,0 +1,30 @@
+{
+  "name": "bluetally-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for the BlueTally asset management API",
+  "type": "module",
+  "bin": {
+    "bluetally-mcp": "src/index.mjs"
+  },
+  "files": [
+    "src",
+    "spec"
+  ],
+  "scripts": {
+    "build-spec": "node scripts/build-spec.mjs",
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bluetally",
+    "asset-management"
+  ],
+  "license": "MIT"
+}
